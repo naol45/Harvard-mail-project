@@ -1,0 +1,19 @@
+textarea {
+    min-height: 400px;
+}
+
+.email-item {
+    border: 2px solid black;
+}
+
+.read {
+    background-color: rgb(186, 184, 184);
+}
+
+.unread {
+    background-color: white;
+}
+
+.email_p {
+    border: 2px solid black;
+}
