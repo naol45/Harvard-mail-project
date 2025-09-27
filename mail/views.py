@@ -107,6 +107,7 @@ def email(request, email_id):
         return JsonResponse({"error": "Email not found."}, status=404)
 
     # Return email contents
+ 
     if request.method == "GET":
         return JsonResponse(email.serialize())
 
